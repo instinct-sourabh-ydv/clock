@@ -3,7 +3,7 @@
 // cache; the cache only answers when the phone is offline. Everything else is
 // stale-while-revalidate: the copy on screen is replaced as soon as the fresh one arrives.
 
-const VERSION = 'flip-clock-v1';
+const VERSION = 'flip-clock-v2';
 const SHELL = ['./'];
 
 self.addEventListener('install', (event) => {
